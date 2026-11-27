@@ -1,0 +1,22 @@
+{
+  "company": "Landmark Properties Pvt. Ltd.",
+  "company_address": "Office 12, Business Park, Pune 411001",
+  "company_contact": "+91 90221 71931 | accounts@landmarkproperties.in",
+  "invoice_no": "INV-1001",
+  "payment_terms": "Due in 15 days",
+  "client": {
+    "contact": "Saurabh Kadam",
+    "company": "Landmark Properties Pvt. Ltd.",
+    "address": "Shop 4, MG Road, Pune 411002",
+    "phone": "9022171931",
+    "email": "saurabh@landmarkproperties.in"
+  },
+  "items": [
+    {"description": "Office rent - November", "qty": 1, "unit_price": 45000},
+    {"description": "Maintenance charges", "qty": 1, "unit_price": 5000}
+  ],
+  "discount": 0,
+  "tax_rate": 0.18,
+  "shipping": 0,
+  "remarks": "Pay by NEFT/UPI. Bank details on request."
+}

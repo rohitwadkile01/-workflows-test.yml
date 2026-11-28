@@ -9,7 +9,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: sudo apt-get update && sudo apt-get install -y libreoffice-calc
-      - run: pip install -r requirements.txt
+      - run: pip install -r requirements.txt python-dotenv
       - run: python send_invoice.py sample_invoice.json
       - uses: actions/upload-artifact@v4
         with:

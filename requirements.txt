@@ -1,2 +1,5 @@
 openpyxl
 requests
+openpyxl
+requests
+python-dotenv
